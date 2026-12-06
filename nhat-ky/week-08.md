@@ -1,7 +1,9 @@
 # BÁO CÁO TIẾN ĐỘ TUẦN 8
 
 **Đề tài:** Hệ thống phát hiện DeepFake chân dung tích hợp DeepLearning  
+
 **Người thực hiện:** Nguyễn Nam Trường   &  Ngô Nguyễn Việt Thắng
+
 **Link DEMO: https://youtu.be/2jryFwmhuQ0?si=JxSmMxcKizXW5Ci_
 ---
 
