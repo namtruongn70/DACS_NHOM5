@@ -1,6 +1,6 @@
 # DACS_NHOM5
 Hệ thống phát hiện Deepfake chân dung tích hợp Deep Learing
-# Link DEMO: https://youtu.be/2jryFwmhuQ0?si=JxSmMxcKizXW5Ci_
+# Link DEMO: [https://youtu.be/2jryFwmhuQ0?si=JxSmMxcKizXW5Ci_](https://youtu.be/EL79QsjmmcU)
 # Link File trọng số: https://drive.google.com/drive/folders/1E04YsyAp2FqAppm_plMPQISIhM4JItUH?usp=sharing
 ## 1. Cài đặt môi trường và thư viện
 
