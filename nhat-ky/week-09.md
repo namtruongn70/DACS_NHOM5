@@ -12,8 +12,6 @@
 ## 1. Tổng hợp công việc đã hoàn thành trong Tuần 9
 ** Link Báo Cáo: https://drive.google.com/drive/folders/1vE3kNCjSpi11DzyCFCw_APXLSr3ekka2?usp=drive_link
 * **Hoàn thiện cấu trúc và nội dung 5 chương của báo cáo:**
-<img width="1160" height="762" alt="{BF9651F1-9A46-4229-9085-289FCE144C52}" src="https://github.com/user-attachments/assets/a4690fb8-7346-406c-b38f-cdac214cb27a" />
-<img width="546" height="770" alt="{6ED0F02C-2FDC-472A-80C0-944912F8EB2E}" src="https://github.com/user-attachments/assets/c7a71ad8-eb3f-425b-b9a5-7cb456c0efd8" />
 
   * **Chương 1 (Tổng quan):** Trình bày bối cảnh thực tế của vấn đề giả mạo DeepFake, xác định mục tiêu tổng quát, 7 mục tiêu cụ thể, phạm vi nghiên cứu và ý nghĩa thực tiễn.
   * **Chương 2 (Cơ sở lý thuyết):** Hệ thống hóa cơ sở xử lý ảnh số, nguồn dữ liệu (`real_vs_fake`, `real_and_fake_face`, mẫu tự thu thập), thuật toán dò mặt Haar Cascade, các bước tiền xử lý/lọc nhòe/cân bằng sáng/đo biến động khung hình (`Diff`), kiến trúc mô hình chính `ResNet50` và hai mô hình đối chứng `MobileNetV2`, `ConvNeXt-Tiny`.
@@ -23,7 +21,8 @@
 * **Hoàn thiện hệ thống hình ảnh, bảng biểu và danh mục:**
   * Bổ sung đầy đủ 19 hình minh họa (sơ đồ kiến trúc, biểu đồ hội tụ huấn luyện, ma trận nhầm lẫn đối chiếu 3 mô hình, ảnh chụp thực nghiệm giao diện ảnh/video và 4 trạng thái WebRTC) và 12 bảng tổng hợp số liệu.
   * Xây dựng bảng **Danh sách các từ viết tắt** (26 thuật ngữ chuyên ngành) và cập nhật tự động **Mục lục**, **Danh mục hình ảnh**, **Danh mục bảng biểu**.
-
+<img width="1160" height="762" alt="{BF9651F1-9A46-4229-9085-289FCE144C52}" src="https://github.com/user-attachments/assets/a4690fb8-7346-406c-b38f-cdac214cb27a" />
+<img width="546" height="770" alt="{6ED0F02C-2FDC-472A-80C0-944912F8EB2E}" src="https://github.com/user-attachments/assets/c7a71ad8-eb3f-425b-b9a5-7cb456c0efd8" /><img width="594" height="754" alt="{1DD0D362-B9C9-463B-9A7D-6B0DCDA10674}" src="https://github.com/user-attachments/assets/0e495b3b-1df7-475a-a75f-e6317f33b870" />
 ---
 
 ## 2. Phân chia công việc chi tiết trong Tuần 9
