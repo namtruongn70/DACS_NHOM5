@@ -22,7 +22,9 @@
   * Bổ sung đầy đủ 19 hình minh họa (sơ đồ kiến trúc, biểu đồ hội tụ huấn luyện, ma trận nhầm lẫn đối chiếu 3 mô hình, ảnh chụp thực nghiệm giao diện ảnh/video và 4 trạng thái WebRTC) và 12 bảng tổng hợp số liệu.
   * Xây dựng bảng **Danh sách các từ viết tắt** (26 thuật ngữ chuyên ngành) và cập nhật tự động **Mục lục**, **Danh mục hình ảnh**, **Danh mục bảng biểu**.
 <img width="1160" height="762" alt="{BF9651F1-9A46-4229-9085-289FCE144C52}" src="https://github.com/user-attachments/assets/a4690fb8-7346-406c-b38f-cdac214cb27a" />
-<img width="546" height="770" alt="{6ED0F02C-2FDC-472A-80C0-944912F8EB2E}" src="https://github.com/user-attachments/assets/c7a71ad8-eb3f-425b-b9a5-7cb456c0efd8" /><img width="594" height="754" alt="{1DD0D362-B9C9-463B-9A7D-6B0DCDA10674}" src="https://github.com/user-attachments/assets/0e495b3b-1df7-475a-a75f-e6317f33b870" />
+| | |
+| :---: | :---: |
+| <img width="420" alt="{6ED0F02C-2FDC-472A-80C0-944912F8EB2E}" src="https://github.com/user-attachments/assets/c7a71ad8-eb3f-425b-b9a5-7cb456c0efd8" /> | <img width="430" alt="{1DD0D362-B9C9-463B-9A7D-6B0DCDA10674}" src="https://github.com/user-attachments/assets/0e495b3b-1df7-475a-a75f-e6317f33b870" /> |
 ---
 
 ## 2. Phân chia công việc chi tiết trong Tuần 9
