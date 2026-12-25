@@ -72,7 +72,7 @@ deepfake_project/
 │   └── res10_300x300_ssd_iter_140000.caffemodel
 ├── nhat-ky/
 └── README.md
-## 5. Hướng dẫn cài đặt & Vận hành (8 bước)
+## 5. Hướng dẫn cài đặt & Vận hành
 
 ### Bước 1: Kích hoạt môi trường ảo và cài đặt thư viện
 
@@ -85,48 +85,44 @@ pip install -r requirements.txt
 ### Bước 2: Tải và đặt đúng vị trí file trọng số
 
 ```text
-1. Tải trọng số từ Google Drive: https://drive.google.com/drive/folders/1E04YsyAp2FqAppm_plMPQISIhM4JItUH?usp=sharing
-2. Đặt các file trọng số vào thư mục gốc dự án hoặc weights/ theo cấu trúc nhánh code hiện hành.
+1. Tải trọng số từ Google Drive: [https://drive.google.com/drive/folders/1E04YsyAp2FqAppm_plMPQISIhM4JItUH?usp=sharing](https://drive.google.com/drive/folders/1E04YsyAp2FqAppm_plMPQISIhM4JItUH?usp=sharing)
+2. Đặt các file trọng số (.pth / .h5 / .onnx / .caffemodel) vào weights/ hoặc thư mục gốc khớp với cấu hình trong code.
 ```
 
 ### Bước 3: Huấn luyện mô hình chính ResNet50 (PyTorch)
 
 ```bash
-python train_resnet50.py
+python training/train_resnet50.py
 ```
 
 ### Bước 4: Huấn luyện các mô hình đối chứng (ConvNeXt-Tiny & MobileNetV2)
 
 ```bash
-python train_ConvNeXt-Tiny.py
-python train.py
+python training/train_ConvNeXt-Tiny.py
+python training/train.py
 ```
 
-### Bước 5: Đánh giá mô hình ResNet50 (PyTorch)
+### Bước 5: Đánh giá độc lập các mô hình trên tập Test (ResNet50, ConvNeXt-Tiny & MobileNetV2)
 
 ```bash
-python eval_test_pytorch.py
+python evaluation/eval_test_ResNet50.py
+python evaluation/eval_test_convnext_tiny.py
+python evaluation/eval_test_MobileNetV2.py
 ```
 
-### Bước 6: Đánh giá mô hình MobileNetV2 (Keras)
+### Bước 6: Khởi chạy ứng dụng chính ResNet50 (PyTorch)
 
 ```bash
-python eval_test.py
+streamlit run apps/app_resnet50_webrtc.py --server.enableCORS=false --server.enableXsrfProtection=false
+streamlit run apps/app_resnet50.py --server.enableCORS=false --server.enableXsrfProtection=false
 ```
 
-### Bước 7: Khởi chạy ứng dụng chính ResNet50 (PyTorch)
+### Bước 7: Khởi chạy các phiên bản ứng dụng đối chứng (ConvNeXt-Tiny & MobileNetV2)
 
 ```bash
-streamlit run app_resnet50_webrtc.py --server.enableCORS=false --server.enableXsrfProtection=false
-streamlit run app_resnet50.py --server.enableCORS=false --server.enableXsrfProtection=false
-```
-
-### Bước 8: Khởi chạy các phiên bản ứng dụng đối chứng (ConvNeXt-Tiny & MobileNetV2)
-
-```bash
-streamlit run app_videocall_convnext_tiny.py --server.enableCORS=false --server.enableXsrfProtection=false
-streamlit run app_videocall.py --server.enableCORS=false --server.enableXsrfProtection=false
-streamlit run app.py --server.enableCORS=false --server.enableXsrfProtection=false
+streamlit run apps/app_videocall_convnext_tiny.py --server.enableCORS=false --server.enableXsrfProtection=false
+streamlit run apps/app_videocall.py --server.enableCORS=false --server.enableXsrfProtection=false
+streamlit run apps/app.py --server.enableCORS=false --server.enableXsrfProtection=false
 ```
 
 ---
