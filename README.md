@@ -72,37 +72,65 @@ deepfake_project/
 │   └── res10_300x300_ssd_iter_140000.caffemodel
 ├── nhat-ky/
 └── README.md
-5. Hướng dẫn cài đặt & Vận hành (8 bước)
-Bước 1: Kích hoạt môi trường ảo và cài đặt thư viện
-Plaintext
+## 5. Hướng dẫn cài đặt & Vận hành (8 bước)
+
+### Bước 1: Kích hoạt môi trường ảo và cài đặt thư viện
+
+```text
 Mở terminal tại thư mục gốc của dự án (deepfake_project):
 venv\Scripts\activate
 pip install -r requirements.txt
-Bước 2: Tải và đặt đúng vị trí file trọng số
-Plaintext
-1. Tải trọng số từ Google Drive: [https://drive.google.com/drive/folders/1E04YsyAp2FqAppm_plMPQISIhM4JItUH?usp=sharing](https://drive.google.com/drive/folders/1E04YsyAp2FqAppm_plMPQISIhM4JItUH?usp=sharing)
+```
+
+### Bước 2: Tải và đặt đúng vị trí file trọng số
+
+```text
+1. Tải trọng số từ Google Drive: https://drive.google.com/drive/folders/1E04YsyAp2FqAppm_plMPQISIhM4JItUH?usp=sharing
 2. Đặt các file trọng số vào thư mục gốc dự án hoặc weights/ theo cấu trúc nhánh code hiện hành.
-Bước 3: Huấn luyện mô hình chính ResNet50 (PyTorch)
-Bash
+```
+
+### Bước 3: Huấn luyện mô hình chính ResNet50 (PyTorch)
+
+```bash
 python train_resnet50.py
-Bước 4: Huấn luyện các mô hình đối chứng (ConvNeXt-Tiny & MobileNetV2)
-Bash
+```
+
+### Bước 4: Huấn luyện các mô hình đối chứng (ConvNeXt-Tiny & MobileNetV2)
+
+```bash
 python train_ConvNeXt-Tiny.py
 python train.py
-Bước 5: Đánh giá mô hình ResNet50 (PyTorch)
-Bash
+```
+
+### Bước 5: Đánh giá mô hình ResNet50 (PyTorch)
+
+```bash
 python eval_test_pytorch.py
-Bước 6: Đánh giá mô hình MobileNetV2 (Keras)
-Bash
+```
+
+### Bước 6: Đánh giá mô hình MobileNetV2 (Keras)
+
+```bash
 python eval_test.py
-Bước 7: Khởi chạy ứng dụng chính ResNet50 (PyTorch)
-Bash
+```
+
+### Bước 7: Khởi chạy ứng dụng chính ResNet50 (PyTorch)
+
+```bash
 streamlit run app_resnet50_webrtc.py --server.enableCORS=false --server.enableXsrfProtection=false
 streamlit run app_resnet50.py --server.enableCORS=false --server.enableXsrfProtection=false
-Bước 8: Khởi chạy các phiên bản ứng dụng đối chứng (ConvNeXt-Tiny & MobileNetV2)
-Bash
+```
+
+### Bước 8: Khởi chạy các phiên bản ứng dụng đối chứng (ConvNeXt-Tiny & MobileNetV2)
+
+```bash
 streamlit run app_videocall_convnext_tiny.py --server.enableCORS=false --server.enableXsrfProtection=false
 streamlit run app_videocall.py --server.enableCORS=false --server.enableXsrfProtection=false
 streamlit run app.py --server.enableCORS=false --server.enableXsrfProtection=false
-6. Nhật ký tiến độ
-Báo cáo tuần (bao gồm hoàn thiện báo cáo và bộ slide 4 phần ở Tuần 10) nằm trong thư mục nhat-ky/.
+```
+
+---
+
+## 6. Nhật ký tiến độ
+
+Báo cáo tuần (bao gồm hoàn thiện báo cáo và bộ slide 4 phần ở Tuần 10) nằm trong thư mục [`nhat-ky/`](./nhat-ky).
